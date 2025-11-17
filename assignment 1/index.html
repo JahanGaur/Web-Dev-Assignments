@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Menu</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #f3eee8;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            gap: 40px;
+        }
+
+        .main-title {
+            color: #c49b63;
+            text-align: center;
+        }
+
+        /* Grid layout */
+        .cont {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            width: 80%;
+            max-width: 1000px;
+        }
+
+        /* Each card */
+        .cont>div {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: 0.3s ease;
+            cursor: pointer;
+        }
+
+        .cont>div:hover {
+            transform: translateY(-5px) scale(1.04);
+            box-shadow: 0 4px 10px #c49b63;
+        }
+
+        /* Header line inside each card */
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: bold;
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            color: #c49b63;
+            font-weight: bold;
+        }
+
+        p {
+            font-size: 14px;
+            color: #666;
+            margin: 0;
+            line-height: 1.4;
+        }
+
+        /* Responsive for mobile */
+        @media (max-width: 768px) {
+            .cont {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .cont {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="main-title">Your Perfect Cup Awaits</h1>
+
+    <div class="cont">
+        <div>
+            <div class="top">
+                <span>Hazelnut Brew</span>
+                <span class="price">$39</span>
+            </div>
+            <p>A smooth blend with a hint of nutty sweetness.</p>
+        </div>
+
+        <div>
+            <div class="top">
+                <span>Ristretto</span>
+                <span class="price">$59</span>
+            </div>
+            <p>Bold and intense flavor crafted for strong coffee lovers.</p>
+        </div>
+
+        <div>
+            <div class="top">
+                <span>Mocha</span>
+                <span class="price">$54</span>
+            </div>
+            <p>Chocolate-rich coffee perfect for dessert moments.</p>
+        </div>
+
+        <div>
+            <div class="top">
+                <span>Caramel Latte</span>
+                <span class="price">$52</span>
+            </div>
+            <p>Sweet caramel mixed with silky steamed milk.</p>
+        </div>
+
+        <div>
+            <div class="top">
+                <span>Piccolo Latte</span>
+                <span class="price">$45</span>
+            </div>
+            <p>A small yet flavorful cup for a quick pick-me-up.</p>
+        </div>
+
+        <div>
+            <div class="top">
+                <span>Espresso</span>
+                <span class="price">$48</span>
+            </div>
+            <p>Classic concentrated shot that energizes instantly.</p>
+        </div>
+
+        <div>
+            <div class="top">
+                <span>Affogato</span>
+                <span class="price">$69</span>
+            </div>
+            <p>Ice cream drowned in a hot espresso shot.</p>
+        </div>
+
+        <div>
+            <div class="top">
+                <span>Americano</span>
+                <span class="price">$42</span>
+            </div>
+            <p>A simple, smooth, and lightly diluted espresso drink.</p>
+        </div>
+
+        <div>
+            <div class="top">
+                <span>Cinnamon Cappuccino</span>
+                <span class="price">$56</span>
+            </div>
+            <p>A frothy delight topped with warm cinnamon aroma.</p>
+        </div>
+    </div>
+</body>
+
+</html>
